@@ -1,0 +1,24 @@
+{
+  "name": "gitlab-repo-monitoring",
+  "type": "module",
+  "version": "0.0.1",
+  "packageManager": "pnpm@10.26.2",
+  "description": "Helps keep GitLab repositories clean by reporting stale branches and inactive issues to developers",
+
+  "scripts": {
+    "lint": "eslint . --fix",
+    "lint:inspector": "eslint --inspect-config",
+    "start": "tsx src/gitlab/monitoring.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@gitbeaker/rest": "40.0.3"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "6.7.3",
+    "@types/node": "20.4.0",
+    "eslint": "9.39.2",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3"
+  }
+}
